@@ -4,7 +4,9 @@
 <P ALIGN=CENTER><BR><BR>
 </P>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"><SPAN STYLE="text-decoration: none"><FONT SIZE=3><SPAN STYLE="font-weight: normal">An
-Alchemist's Stone is used to craft Reagent and Crafting Tables:</SPAN></FONT></SPAN></P>
+Alchemist's Stone is used to craft Reagent and Crafting Tables</SPAN></FONT></SPAN></P>
+<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><SPAN STYLE="text-decoration: none"><FONT SIZE=3><SPAN STYLE="font-weight: normal">It is 
+crafted using Diamonds, Emeralds, Nether Quartz and Glowstone Dust:</SPAN></FONT></SPAN></P>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"><SPAN STYLE="text-decoration: none"><IMG SRC="http://minibigs.co.uk/images/reagentcraft/alstone.png" NAME="Alchemist's Stone" ALIGN=MIDDLE WIDTH=307 HEIGHT=141 BORDER=0></SPAN></P>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
 </P>
@@ -91,7 +93,7 @@ Alchemist's Stone is used to craft Reagent and Crafting Tables:</SPAN></FONT></S
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><U><B>Crafting Stones </B></U>
 	</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">Crafting Stones are
-	combined with resources and other Crafting Stones to craft new
+	combined with resources and sometimes with other Crafting Stones to craft new
 	Production Stones</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>For example, a
 	Crafting Stone surrounded by Rotten Flesh can be crafted to produce 
@@ -164,6 +166,15 @@ Table recipe</SPAN></SPAN></P>
 <UL>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">It can pay to craft a
 	reagentcraft Pickaxe near the start, as these are very efficient</P>
+</UL>
+<UL>
+<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
+</P>
+	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">Reagent Ore generates equally from level 1 to level 70 in the overworld</P>
+</UL>
+<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
+</P>
+<UL>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">Your Alchemists Stone
 	never takes damage and remains in the crafting grid 
 	</P>
