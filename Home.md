@@ -1,3 +1,23 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD>
+	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=windows-1252">
+	<TITLE></TITLE>
+	<META NAME="GENERATOR" CONTENT="OpenOffice 4.1.5  (Win32)">
+	<META NAME="AUTHOR" CONTENT="none or your ">
+	<META NAME="CREATED" CONTENT="20191020;10543157">
+	<META NAME="CHANGEDBY" CONTENT="none or your ">
+	<META NAME="CHANGED" CONTENT="20191020;21523622">
+	<META NAME="CHANGEDBY" CONTENT="none or your ">
+	<STYLE TYPE="text/css">
+	<!--
+		@page { margin: 2cm }
+		P { margin-bottom: 0.21cm }
+		A:link { so-language: zxx }
+	-->
+	</STYLE>
+</HEAD>
+<BODY LANG="en-GB" BGCOLOR="#99cccc" DIR="LTR">
 <P><BR><BR>
 </P>
 <P><BR><BR>
@@ -129,7 +149,7 @@ Alchemist's Stone is used to craft Reagent and Crafting Tables:</SPAN></FONT></S
 <P ALIGN=CENTER STYLE="font-weight: normal; text-decoration: none">This
 is turned on by default &amp; allows Reagent Jewels and an 
 </P>
-<P ALIGN=CENTER STYLE="font-weight: normal; text-decoration: none">Emerld
+<P ALIGN=CENTER STYLE="font-weight: normal; text-decoration: none">Emerald
 to be used in place of Diamonds in the</P>
 <P ALIGN=CENTER><SPAN STYLE="text-decoration: none"><SPAN STYLE="font-weight: normal">Crafting
 Table recipe</SPAN></SPAN></P>
@@ -141,6 +161,10 @@ Table recipe</SPAN></SPAN></P>
 <UL>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">JEI is a good mod that
 	lets you easily view them</P>
+</UL>
+</UL>
+<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
+</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">You will need some
 	expensive resources to enable you to advance so it is 
 	</P>
@@ -171,3 +195,5 @@ Table recipe</SPAN></SPAN></P>
 </UL>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
 </P>
+</BODY>
+</HTML>
