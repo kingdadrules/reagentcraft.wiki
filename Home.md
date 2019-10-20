@@ -63,7 +63,6 @@ crafted using Diamonds, Emeralds, Nether Quartz and Glowstone Dust:</SPAN></FONT
 	crafted to make 1 X Reagent of the next highest level (1-6) 
 	</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><IMG SRC="http://minibigs.co.uk/images/reagentcraft/reagentl1tol2.png" NAME="Make Reagent Level 2" ALIGN=MIDDLE WIDTH=307 HEIGHT=139 BORDER=0></P>
-
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">1 X Reagent can be
 	crafted to make 2 X Reagent of the next lowest level</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><IMG SRC="http://minibigs.co.uk/images/reagentcraft/reagentl2tol1.png" NAME="Make Reagent Level 1" ALIGN=MIDDLE WIDTH=307 HEIGHT=139 BORDER=0></P>
