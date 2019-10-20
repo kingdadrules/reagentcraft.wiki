@@ -1,27 +1,3 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<HTML>
-<HEAD>
-	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=windows-1252">
-	<TITLE></TITLE>
-	<META NAME="GENERATOR" CONTENT="OpenOffice 4.1.5  (Win32)">
-	<META NAME="AUTHOR" CONTENT="none or your ">
-	<META NAME="CREATED" CONTENT="20191020;10543157">
-	<META NAME="CHANGEDBY" CONTENT="none or your ">
-	<META NAME="CHANGED" CONTENT="20191020;21523622">
-	<META NAME="CHANGEDBY" CONTENT="none or your ">
-	<STYLE TYPE="text/css">
-	<!--
-		@page { margin: 2cm }
-		P { margin-bottom: 0.21cm }
-		A:link { so-language: zxx }
-	-->
-	</STYLE>
-</HEAD>
-<BODY LANG="en-GB" BGCOLOR="#99cccc" DIR="LTR">
-<P><BR><BR>
-</P>
-<P><BR><BR>
-</P>
 <P ALIGN=CENTER><BR><BR>
 </P>
 <P ALIGN=CENTER><FONT SIZE=4><U><B>A NEW WAY TO GET RESOURCES</B></U></FONT></P>
@@ -162,7 +138,6 @@ Table recipe</SPAN></SPAN></P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">JEI is a good mod that
 	lets you easily view them</P>
 </UL>
-</UL>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
 </P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">You will need some
@@ -190,10 +165,12 @@ Table recipe</SPAN></SPAN></P>
 	</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">after crafting so you
 	only ever need make one</P>
+</UL>
+<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
+</P>
+<UL>
 	<P ALIGN=CENTER>Crafting Stones are consumed each time they are used
 	in a crafting operation</P>
 </UL>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
 </P>
-</BODY>
-</HTML>
