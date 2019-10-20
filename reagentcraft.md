@@ -5,9 +5,6 @@ This mod introduces a new way of obtaining minecraft resources.
 =========================================================
 ***
 
-[reagentcraft ... A new way to get mibecraft resources](http://minibigs.co.uk/images/reagentstones1.png)
-
-
 * Mine Reagent ore and smelt it into Reagent Ingots.
 
 * Reagent Ingots can be crafted into Reagent Jewels, which are then crafted into reagentcraft tools, armor, the sword and Crafting Stones.
