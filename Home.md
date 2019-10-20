@@ -60,8 +60,12 @@ Alchemist's Stone is used to craft Reagent and Crafting Tables:</SPAN></FONT></S
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">2 X Reagent can be
 	crafted to make 1 X Reagent of the next highest level (1-6) 
 	</P>
+	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><IMG SRC="http://minibigs.co.uk/images/reagentcraft/reagentl1tol2.png" NAME="Make Reagent Level 2" ALIGN=MIDDLE WIDTH=307 HEIGHT=139 BORDER=0></P>
+
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">1 X Reagent can be
 	crafted to make 2 X Reagent of the next lowest level</P>
+	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><IMG SRC="http://minibigs.co.uk/images/reagentcraft/reagentl2tol1.png" NAME="Make Reagent Level 1" ALIGN=MIDDLE WIDTH=307 HEIGHT=139 BORDER=0></P>
+
 </UL>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>
 </P>
@@ -71,7 +75,7 @@ Alchemist's Stone is used to craft Reagent and Crafting Tables:</SPAN></FONT></S
 	with the right level reagent, are used to produce the actual
 	minecraft resource you need</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><BR>For example, a Stone
-	of Leather and Reagent level 3 can crafted together 
+	of Leather and Reagent level 3 can be crafted together 
 	</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm">to produce 4 X leather:</P>
 	<P ALIGN=CENTER STYLE="margin-bottom: 0cm"><IMG SRC="http://minibigs.co.uk/images/reagentcraft/leather.png" NAME="Leather" ALIGN=MIDDLE WIDTH=307 HEIGHT=139 BORDER=0></P>
