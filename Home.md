@@ -58,7 +58,7 @@
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm">Gives 18 attack damage</P>
 <P ALIGN=CENTER STYLE="margin-bottom: 0cm"></P>
 <P ALIGN=CENTER><B>Redstone Smelting</B></P>
-<P ALIGN=CENTER>Allows smelting of Redstone Dust into Reagent Nugget</P>
+<P ALIGN=CENTER>Allows smelting of Redstone into Reagent Nugget</P>
 <P ALIGN=CENTER></P>
 <P ALIGN=CENTER><U><B>Alternate Crafting Stone recipe</B></U></P>
 <P ALIGN=CENTER STYLE="font-weight: normal; text-decoration: none">This is turned on by default &amp; allows Reagent Jewels and an </P>
